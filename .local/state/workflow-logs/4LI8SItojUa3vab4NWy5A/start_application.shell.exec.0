@@ -1,0 +1,17 @@
+
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0K6:52:23 AM [express] serving on port 5000
+
+A PostCSS plugin did not pass the `from` option to `postcss.parse`. This may cause imported assets to be incorrectly transformed. If you've recently added a PostCSS plugin that raised this warning, please contact the package author to fix the issue.
+[2m6:52:27 AM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "@assets/6494150E-08E1-43A6-8CDA-0D4A02748BDD_1773160585375.png" from "client/src/components/ChatBot.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36m/home/runner/workspace/client/src/components/ChatBot.tsx[39m:5:20
+[33m  20 |  import { MessageCircle, X, Send, Bot, User, ArrowRight } from "lucide-react";
+  21 |  import { Link } from "wouter";
+  22 |  import logoImg from "@assets/6494150E-08E1-43A6-8CDA-0D4A02748BDD_1773160585375.png";
+     |                       ^
+  23 |  const knowledgeBase = {
+  24 |    greeting: {[39m
+[1G[0K⠙[1G[0K

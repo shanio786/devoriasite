@@ -1,0 +1,249 @@
+1️⃣ Tech Stack (Best for Advanced Site)
+
+Ye stack use karo:
+
+Frontend
+
+Next.js
+
+React
+
+Tailwind CSS
+
+Animations
+
+GSAP
+
+Framer Motion
+
+Lenis Smooth Scroll
+
+3D / advanced effects
+
+Three.js
+
+Spline
+
+WebGL shaders
+
+SEO
+
+Next.js built-in SEO
+
+Schema markup
+
+Dynamic meta tags
+
+2️⃣ Website Structure
+Home
+
+Hero animation + services + portfolio + CTA
+
+Services
+
+Web Development
+
+App Development
+
+Digital Marketing
+
+Automation / AI
+
+Portfolio
+
+Projects showcase
+
+About
+
+Company story
+
+Blog
+
+SEO traffic
+
+Contact
+
+Lead form
+
+3️⃣ Homepage Advanced Layout
+Hero Section
+
+Fullscreen hero
+
+Elements:
+
+animated gradient background
+
+floating 3D object
+
+typing text animation
+
+parallax mouse effect
+
+Example hero text:
+
+We Build Digital Experiences
+
+Buttons:
+
+Start Project
+
+View Work
+
+4️⃣ Advanced Scroll Effects
+
+Use:
+
+Lenis Smooth Scroll
+
+Effects:
+
+parallax sections
+
+fade in animations
+
+image reveal animations
+
+sticky sections
+
+horizontal scrolling
+
+Example:
+
+Section scroll → image zoom animation
+
+5️⃣ GSAP Animations
+
+Add:
+
+text reveal animation
+
+letters animate one by one
+
+image reveal animation
+
+clip-path animation
+
+scroll timeline
+
+scroll ke sath animation
+
+6️⃣ Three.js Effects
+
+Top agencies ye use karti hain.
+
+Ideas:
+
+3D floating sphere
+
+interactive particles
+
+code particles background
+
+mouse reactive objects
+
+Example:
+
+mouse move → particles move
+
+7️⃣ Advanced UI Effects
+
+Use:
+
+glass morphism
+
+blur panels
+
+gradient borders
+
+neon hover effects
+
+magnetic buttons
+
+cursor attraction effect
+
+custom cursor
+
+circle follow cursor
+
+8️⃣ Portfolio Section
+
+Cards animation:
+
+hover → 3D tilt
+
+project open → fullscreen animation
+
+9️⃣ Performance Optimization
+
+Heavy animations ke bawajood speed fast honi chahiye.
+
+Use:
+
+Image optimization
+
+Next.js Image component
+
+Lazy loading
+
+animations after scroll
+
+Code splitting
+
+dynamic imports
+
+CDN
+
+Vercel hosting
+
+🔟 SEO Plan
+Technical SEO
+
+meta tags
+
+sitemap
+
+robots.txt
+
+schema markup
+
+Content SEO
+
+Blog topics:
+
+Web development tips
+
+SEO strategies
+
+AI automation
+
+1️⃣1️⃣ Mobile Optimization
+
+Mobile me:
+
+animations lighter
+
+smaller 3D objects
+
+fast loading images
+
+1️⃣2️⃣ Extra Advanced Features
+
+Add these:
+
+AI chatbot
+dark/light mode
+project cost calculator
+animated case studies
+micro interactions
+1️⃣3️⃣ Design Inspiration
+
+Sites jese:
+
+awwwards winners
+
+stripe.com
+
+linear.app
+
+apple.com
